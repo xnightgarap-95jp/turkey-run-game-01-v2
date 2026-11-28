@@ -1,0 +1,42 @@
+/* Gobble Run v2 — page shell. One job: centre the canvas on a dark
+   autumn page and keep the status and help lines readable. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #2b1a12;
+  color: #ffe9b0;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+#stage {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+  text-align: center;
+}
+
+#game {
+  display: block;
+  width: 960px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 4px solid #ffb347;
+  border-radius: 12px;
+  background: #f7b733;
+}
+
+#status {
+  min-height: 1.4em;
+  margin: 10px 0 4px;
+  font-size: 15px;
+}
+
+#help {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
